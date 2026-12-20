@@ -11,7 +11,7 @@ Bring your own ipapi.is account: every installation uses the operator's own look
 
 ![Overview](docs/screenshots/overview.png)
 
-**Status:** `0.1.0-alpha` – works and is tested (157 assertions), running in production on a
+**Status:** `0.1.0-alpha` – works and is tested (158 assertions), running in production on a
 handful of sites, but young. See [Known limitations](#known-limitations) before relying on it.
 Docs and UI are German-first (the UI ships German and English; this README is English).
 
@@ -185,5 +185,7 @@ Screenshots in `docs/screenshots/` come from the demo seeder
 MIT – see [LICENSE](LICENSE).
 
 © PHOENIXSEO · <https://phoenixseo.de/>
+
+If the radar is useful to you, you can [buy me a coffee on Ko-fi](https://ko-fi.com/phoenixseo) – optional, nothing is gated behind it.
 
 Not affiliated with ipapi.is; ipapi.is is a separate service with its own terms.

@@ -56,6 +56,8 @@ td.prog{min-width:170px}
 .foot a{color:#2a5db0;text-decoration:underline}
 .foot a:hover{color:#174a9e}
 .foot .muted{color:#8b97a7;font-size:.78rem;margin-top:.15rem}
+.foot a.kofi{display:inline-flex;align-items:center;gap:.4rem;margin-top:.6rem;padding:.34rem .85rem;border-radius:999px;background:#FF5E5B;color:#fff;font-size:.82rem;font-weight:600;text-decoration:none;box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.foot a.kofi:hover{background:#e05350;color:#fff}
 .help-steps li{margin-bottom:.75rem}
 .help-steps p{margin:.15rem 0 0}
 .help-q{margin:.6rem 0}

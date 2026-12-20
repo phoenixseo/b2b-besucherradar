@@ -418,6 +418,7 @@ eq('i18n de/en same keys reverse', [], array_values(array_diff($enKeys, $deKeys)
 eq('i18n help keys present', true, count(array_filter($deKeys, static fn($k) => str_starts_with((string)$k, 'help.'))) >= 40);
 eq('i18n nav help de', 'Hilfe', t('nav.help'));
 eq('layout source link', true, str_contains((string)file_get_contents(__DIR__ . '/../templates/layout.php'), 'https://github.com/phoenixseo/b2b-besucherradar'));
+eq('layout kofi link', true, str_contains((string)file_get_contents(__DIR__ . '/../templates/layout.php'), 'https://ko-fi.com/phoenixseo'));
 
 echo "passes={$GLOBALS['passes']} fails={$GLOBALS['fails']}\n";
 exit($GLOBALS['fails'] > 0 ? 1 : 0);

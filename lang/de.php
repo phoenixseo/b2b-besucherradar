@@ -150,6 +150,7 @@ return [
     'settings.collector_cap' => 'Collector-Tageslimit (Treffer pro Tag)',
     'settings.collector_cap_hint' => 'Schutz für den offenen Collector-Endpoint: höchstens so viele Collector-Treffer pro Kalendertag. Leer oder 0 = Standard {n}.',
     'foot.source' => 'Quellcode auf GitHub',
+    'foot.kofi' => 'Kaffee spendieren',
     'settings.data' => 'Daten',
 
     'nav.help' => 'Hilfe',
