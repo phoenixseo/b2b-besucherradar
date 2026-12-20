@@ -1,0 +1,7 @@
+status,ipAddress,host,request,userAgent,countryCode,sizeBytes,durationMs,timestamp
+301,93.184.216.34,example.test,"GET / HTTP/1.1","Mozilla/5.0+(compatible; UptimeRobot/2.0; http://www.uptimerobot.com/)",DE,0,238.745,2026-12-18T22:58:45.000000Z
+200,2606:2800:220:1:248:1893:25c8:1946,www.example.test,"POST /wp-admin/admin-ajax.php HTTP/1.1","WordPress/7.2; https://www.example.test",DE,0,254.556,2026-12-18T22:58:39.000000Z
+200,2606:2800:220:1:248:1893:25c8:1946,www.example.test,"POST /wp-cron.php?doing_wp_cron=1797634717.9253990650177001953125 HTTP/1.1","WordPress/7.2; https://www.example.test",DE,0,13.079,2026-12-18T22:58:38.000000Z
+200,93.184.216.35,www.example.test,"GET /?rnd=1797634704301 HTTP/1.1",ManageWP-UptimeMonitoring,US,35834,421.527,2026-12-18T22:58:26.000000Z
+301,93.184.216.35,example.test,"GET /?rnd=1797634704301 HTTP/1.1",ManageWP-UptimeMonitoring,US,0,240.488,2026-12-18T22:58:26.000000Z
+kaputt,zeile,ohne,format

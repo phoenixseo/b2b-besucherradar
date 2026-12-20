@@ -1,0 +1,7 @@
+config.local.php
+data/*
+!data/.htaccess
+*.sqlite
+*.log
+dist/
+.DS_Store

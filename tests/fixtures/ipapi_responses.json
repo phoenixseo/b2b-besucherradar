@@ -1,0 +1,38 @@
+{
+  "google_bot": {
+    "is_crawler": "GoogleBot", "is_datacenter": true, "is_tor": false, "is_proxy": false, "is_vpn": false, "is_abuser": false,
+    "company": {"name": "Google LLC", "domain": "google.com", "type": "hosting"},
+    "asn": {"asn": 15169, "org": "Google LLC"}, "hostname": "crawl-66-249-70-224.googlebot.com",
+    "location": {"city": "Mountain View", "country_code": "US"}
+  },
+  "claude_bot": {
+    "is_crawler": "ClaudeBot", "is_datacenter": true,
+    "company": {"name": "Anthropic, PBC", "domain": "anthropic.com", "type": "business"},
+    "asn": {"asn": 399358, "org": "Anthropic, PBC"}, "hostname": null,
+    "location": {"city": "San Francisco", "country_code": "US"}
+  },
+  "unknown_bot": {"is_crawler": "SomeNewBot", "company": null, "asn": null, "hostname": null, "location": null},
+  "firm": {
+    "is_crawler": false, "is_tor": false, "is_proxy": false, "is_vpn": false, "is_abuser": false,
+    "is_datacenter": false, "is_mobile": false, "is_satellite": false, "is_anycast": false, "is_bogon": false,
+    "company": {"name": "Muster GmbH", "domain": "muster-gmbh.de", "type": "business", "network": "217.160.0.0 - 217.160.255.255"},
+    "asn": {"asn": 8560, "org": "IONOS SE"}, "hostname": "mail.muster-gmbh.de",
+    "location": {"city": "Lübeck", "country_code": "DE"}
+  },
+  "edu": {
+    "is_crawler": false, "is_tor": false, "is_proxy": false, "is_vpn": false, "is_abuser": false,
+    "is_datacenter": false, "is_mobile": false, "is_satellite": false, "is_anycast": false, "is_bogon": false,
+    "company": {"name": "Universität Lübeck", "domain": "uni-luebeck.de", "type": "education"},
+    "asn": {"asn": 1234, "org": "Uni"}, "hostname": "host.uni-luebeck.de",
+    "location": {"city": "Lübeck", "country_code": "DE"}
+  },
+  "tor": {"is_crawler": false, "is_tor": true, "company": {"name": "Hetzner Online GmbH", "domain": "hetzner.com", "type": "hosting"}},
+  "vpn": {"is_crawler": false, "is_vpn": true, "is_tor": false, "is_proxy": false, "is_abuser": false, "vpn": {"service": "NordVPN"}, "company": {"name": "NordVPN", "domain": "nordvpn.com", "type": "hosting"}},
+  "abuser": {"is_crawler": false, "is_abuser": true, "is_tor": false, "is_proxy": false, "is_vpn": false, "abuser": {"source_count": 3, "total_sources": 54}, "company": {"name": "VPS ACE", "domain": "vpsace.com", "type": "business"}},
+  "egress": {"is_crawler": false, "is_tor": false, "is_proxy": false, "is_vpn": false, "is_abuser": false, "egress_service": {"name": "Zscaler"}, "company": {"name": "Zscaler", "domain": "zscaler.com", "type": "business"}},
+  "isp": {"is_crawler": false, "is_tor": false, "is_proxy": false, "is_vpn": false, "is_abuser": false, "is_datacenter": false, "is_mobile": false, "is_satellite": false, "is_anycast": false, "is_bogon": false, "company": {"name": "Deutsche Telekom AG", "domain": "telekom.de", "type": "isp"}},
+  "mobile": {"is_crawler": false, "is_tor": false, "is_proxy": false, "is_vpn": false, "is_abuser": false, "is_mobile": true, "company": {"name": "Telefónica Germany", "domain": "telefonica.de", "type": "isp"}},
+  "hosting_business": {"is_crawler": false, "is_tor": false, "is_proxy": false, "is_vpn": false, "is_abuser": false, "is_datacenter": true, "is_mobile": false, "company": {"name": "HostPapa", "domain": "hostpapa.com", "type": "business"}},
+  "unknown": {"is_crawler": false, "is_tor": false, "is_proxy": false, "is_vpn": false, "is_abuser": false, "company": null},
+  "anycast": {"is_crawler": false, "is_tor": false, "is_proxy": false, "is_vpn": false, "is_abuser": false, "is_anycast": true, "company": {"name": "Cloudflare, Inc.", "domain": "cloudflare.com", "type": "hosting"}}
+}
