@@ -149,6 +149,7 @@ return [
     'settings.key_invalid' => 'The stored ipapi.is key was rejected (403). Please enter a new key.',
     'settings.collector_cap' => 'Collector daily cap (hits per day)',
     'settings.collector_cap_hint' => 'Protects the public collector endpoint: at most this many collector hits per calendar day. Empty or 0 = default {n}.',
+    'foot.source' => 'Source on GitHub',
     'settings.data' => 'Data',
 
     'nav.help' => 'Help',

@@ -50,8 +50,12 @@ code{background:#eef2f7;padding:.1rem .35rem;border-radius:4px;font-size:.88rem}
 .bar{height:8px;background:#e6ebf2;border-radius:4px;overflow:hidden;min-width:90px;margin:.15rem 0}
 .bar span{display:block;height:100%;background:#1f5fd0}
 td.prog{min-width:170px}
-.foot{margin-top:1.5rem;color:#8b97a7;font-size:.8rem;text-align:center}
-.foot a{color:inherit;text-decoration:underline}
+.foot{margin-top:2rem;padding-top:1rem;border-top:1px solid #e3e9f0;color:#5f6c7c;font-size:.86rem;text-align:center;line-height:1.7}
+.foot-row{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:.35rem .5rem}
+.foot-row .sep{color:#a8b3c0}
+.foot a{color:#2a5db0;text-decoration:underline}
+.foot a:hover{color:#174a9e}
+.foot .muted{color:#8b97a7;font-size:.78rem;margin-top:.15rem}
 .help-steps li{margin-bottom:.75rem}
 .help-steps p{margin:.15rem 0 0}
 .help-q{margin:.6rem 0}

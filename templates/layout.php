@@ -38,7 +38,16 @@ $base = '?days=' . $days;
   <?php if (!empty($flashErr)): ?><div class="flash err"><?= e($flashErr) ?></div><?php endif; ?>
   <?php if (Db::get('key_status') === 'invalid'): ?><div class="flash err"><?= e(t('settings.key_invalid')) ?></div><?php endif; ?>
   <?php include $template; ?>
-  <footer class="foot"><?= e(t('app.title')) ?> · ipapi.is · © <a href="https://phoenixseo.de/" target="_blank" rel="noopener">PHOENIXSEO</a> · <?= e(date('Y-m-d H:i')) ?></footer>
+  <footer class="foot">
+    <div class="foot-row">
+      <span>© <a href="https://phoenixseo.de/" target="_blank" rel="noopener">PHOENIXSEO</a></span>
+      <span class="sep">·</span>
+      <a href="https://github.com/phoenixseo/b2b-besucherradar" target="_blank" rel="noopener"><?= e(t('foot.source')) ?></a>
+      <span class="sep">·</span>
+      <span><?= e(t('app.title')) ?> · ipapi.is</span>
+    </div>
+    <div class="foot-row muted">Stand: <?= e(date('Y-m-d H:i')) ?></div>
+  </footer>
 </div>
 <script src="assets/worker.js"></script>
 <script src="assets/live.js"></script>

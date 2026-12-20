@@ -9,7 +9,7 @@ Bring your own ipapi.is account: every installation uses the operator's own look
 
 ![Overview](docs/screenshots/overview.png)
 
-**Status:** `0.1.0-alpha` – works and is tested (156 assertions), running in production on a
+**Status:** `0.1.0-alpha` – works and is tested (157 assertions), running in production on a
 handful of sites, but young. See [Known limitations](#known-limitations) before relying on it.
 Docs and UI are German-first (the UI ships German and English; this README is English).
 
@@ -168,7 +168,7 @@ Not supported:
 
 ```bash
 php tests/run.php
-# passes=156 fails=0
+# passes=157 fails=0
 ```
 
 The suite covers log parsers (combined, CSV, Hostinger), classification order, aggregation
