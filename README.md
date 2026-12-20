@@ -1,5 +1,7 @@
 # B2B Besucherradar
 
+[![tests](https://github.com/phoenixseo/b2b-besucherradar/actions/workflows/tests.yml/badge.svg)](https://github.com/phoenixseo/b2b-besucherradar/actions/workflows/tests.yml)
+
 A small self-hosted PHP app that shows **which companies visited your website** – looked up
 via the [ipapi.is](https://ipapi.is/) API – and separates the rest of the traffic into bots,
 suspicious visitors and noise. No framework, no build step, one SQLite file.
@@ -173,8 +175,7 @@ php tests/run.php
 
 The suite covers log parsers (combined, CSV, Hostinger), classification order, aggregation
 idempotence, cache expiry, worker error paths (stubbed HTTP lookup), collector rate limits,
-page/import filters and i18n key parity. It runs on PHP 8.1, 8.2 and 8.3 (CI workflow in
-`.github/workflows/tests.yml`; written, not yet run on GitHub).
+page/import filters and i18n key parity. It runs on PHP 8.1, 8.2 and 8.3 (CI workflow `.github/workflows/tests.yml`, green on GitHub Actions).
 
 Screenshots in `docs/screenshots/` come from the demo seeder
 (`php scripts/demo/seed.php`), rendered at 1280 px width in Chromium.
